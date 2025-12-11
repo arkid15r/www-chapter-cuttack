@@ -24,7 +24,7 @@ Our meetings are open to the public, and you do not need to be a member to atten
 ## Welcome
 OWASP Cuttack Chapter was founded in the mid of 2016 by a group of security passionated youngsters to share the knowledge for cyber security, and spread cyber awareness, free of cost. Initially our intention was to create awareness about cybersecurity along with spreading the works of the community, but now we are organising meet ups and webinar on App Sec and IOT Sec.
 ## Participation
-The Open Web Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security.  
+The Open Worldwide Application Security Project (OWASP) is a nonprofit foundation that works to improve the security of software. All of our projects ,tools, documents, forums, and chapters are free and open to anyone interested in improving application security.  
 
 To be a SPEAKER at any OWASP Chapter in the world simply review the speaker agreement and then contact the local chapter leader with details of what OWASP Project, independent research, or related software security topic you would like to present.  
 
